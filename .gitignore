@@ -7,3 +7,7 @@ __pycache__/
 .streamlit/secrets.toml
 *.zip*
 *.rar
+
+config.json
+*.db
+*.log
