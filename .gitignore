@@ -1,0 +1,9 @@
+data/
+python/
+__pycache__/
+*.pyc
+.env*
+.venv/
+.streamlit/secrets.toml
+*.zip*
+*.rar
