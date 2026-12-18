@@ -1,5 +1,7 @@
 # Temu 美国站 AI 运营助手 | Temu US AI Seller Assistant
 
+![Temu 美国站运营助手「一键全流程」界面 · Temu US AI Seller Assistant — product details and workflow steps](./temu-workflow.webp)
+
 [下载发布版 · Download release](https://github.com/zhw832019-afk/Temu-Assistant/releases/latest) · [English guide](#english-guide) · [问题反馈 · Issues](https://github.com/zhw832019-afk/Temu-Assistant/issues)
 
 **中文界面，双语教程。** 这是独立开发的本地工具，非 Temu 官方产品。每个人在自己的电脑上运行。可以分享下载链接，不能把自己浏览器里的 127.0.0.1 当作公共网址。
